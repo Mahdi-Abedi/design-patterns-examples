@@ -18,6 +18,7 @@
         <module>factory-method</module>
         <module>factory-abstract</module>
         <module>factpry-spring</module>
+        <module>command</module>
     </modules>
 
     <properties>
